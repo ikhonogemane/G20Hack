@@ -20,6 +20,16 @@ export default function Marketplace() {
 
   const { data: products, isLoading: productsLoading } = useQuery<Product[]>({
     queryKey: ['/api/products', selectedCategory],
+    queryFn: async () => {
+      const params = selectedCategory && selectedCategory !== 'all' 
+        ? `?category=${selectedCategory}` 
+        : '';
+      const response = await fetch(`/api/products${params}`);
+      if (!response.ok) {
+        throw new Error('Failed to fetch products');
+      }
+      return response.json();
+    },
   });
 
   const { data: entrepreneurs, isLoading: entrepreneursLoading } = useQuery<Entrepreneur[]>({

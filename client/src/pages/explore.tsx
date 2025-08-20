@@ -23,6 +23,16 @@ export default function Explore() {
 
   const { data: villages, isLoading, error } = useQuery<Village[]>({
     queryKey: ['/api/villages', selectedCategory],
+    queryFn: async () => {
+      const params = selectedCategory && selectedCategory !== 'all' 
+        ? `?category=${selectedCategory}` 
+        : '';
+      const response = await fetch(`/api/villages${params}`);
+      if (!response.ok) {
+        throw new Error('Failed to fetch villages');
+      }
+      return response.json();
+    },
     enabled: true,
   });
 

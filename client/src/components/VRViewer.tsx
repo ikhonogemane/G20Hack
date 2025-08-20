@@ -35,8 +35,8 @@ export default function VRViewer({ village, onClose }: VRViewerProps) {
   const [showStoryPanel, setShowStoryPanel] = useState(false);
   const { toast } = useToast();
 
-  // Mock 360 images - in production these would come from village.vrImages
-  const vrImages = village.vrImages?.length > 0 ? village.vrImages : [
+  // Use village VR images with fallbacks
+  const vrImages = village.vrImages && village.vrImages.length > 0 ? village.vrImages : [
     village.imageUrl, // Fallback to main village image
     "https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080",
     "https://images.unsplash.com/photo-1531722569936-825d3dd91b15?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080",
