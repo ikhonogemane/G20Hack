@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roots to Realities - South African Cultural Heritage</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, #1a1a1a 0%, #2d4a22 100%);
+            color: white;
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 2rem;
+            text-align: center;
+        }
+        h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            background: linear-gradient(45deg, #ff6b35, #f7931e);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 3rem;
+            opacity: 0.9;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        .feature {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 10px;
+            backdrop-filter: blur(10px);
+        }
+        .api-links {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 10px;
+            margin-top: 2rem;
+        }
+        .api-links h2 {
+            margin-bottom: 1rem;
+        }
+        .api-links a {
+            color: #f7931e;
+            text-decoration: none;
+            display: block;
+            padding: 0.5rem;
+            margin: 0.5rem 0;
+        }
+        .api-links a:hover {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Roots to Realities</h1>
+        <p class="subtitle">Discover authentic South African tribal villages through immersive experiences</p>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>🏛️ Tribal Villages</h3>
+                <p>Explore 6 authentic South African tribal communities: Zulu, Xhosa, Tswana, Sotho, Ndebele, and Venda cultures</p>
+            </div>
+            <div class="feature">
+                <h3>🎨 Traditional Marketplace</h3>
+                <p>Purchase authentic products: Zulu beadwork, Basotho blankets, biltong, rooibos tea, and cultural experiences</p>
+            </div>
+            <div class="feature">
+                <h3>📚 Ubuntu Training</h3>
+                <p>Learn digital skills with Ubuntu philosophy and traditional African cooperative business principles</p>
+            </div>
+        </div>
+
+        <div class="api-links">
+            <h2>🔗 Django REST API Endpoints</h2>
+            <a href="/api/villages/" target="_blank">📍 Villages API - Explore tribal communities</a>
+            <a href="/api/entrepreneurs/" target="_blank">👨‍💼 Entrepreneurs API - Meet traditional artisans</a>
+            <a href="/api/products/" target="_blank">🛍️ Products API - Browse authentic items</a>
+            <a href="/api/training-modules/" target="_blank">🎓 Training Modules API - Ubuntu digital skills</a>
+            <a href="/api/ai-stories/" target="_blank">📖 AI Stories API - Cultural narratives</a>
+            <a href="/admin/" target="_blank">⚙️ Django Admin Panel</a>
+        </div>
+
+        <p style="margin-top: 2rem; opacity: 0.7;">
+            Django REST Framework Backend • PostgreSQL Database • South African Cultural Heritage
+        </p>
+    </div>
+</body>
+</html>

@@ -4,6 +4,17 @@ Roots to Realities is a comprehensive web application that connects global users
 
 ## Recent Updates (August 2025)
 
+**Framework Migration to Django (August 21, 2025) - COMPLETED:**
+- Successfully converted from React/Express.js to Django 5.2.5 framework
+- Migrated all South African tribal village data to Django models
+- Created 4 modular Django apps: villages, marketplace, training, accounts
+- Implemented Django REST Framework with comprehensive API endpoints
+- Set up PostgreSQL database with complete data seeding
+- Converted authentication to Django's built-in user management
+- Integrated Stripe payment processing for marketplace
+- Preserved all 6 authentic tribal villages with cultural content
+- Added Django admin interface for content management
+
 **Major Content Localization to South Africa:**
 - Completely rebuilt village database with 6 authentic South African tribal villages
 - Updated all entrepreneurs to represent traditional South African artisans  
@@ -20,8 +31,32 @@ Preferred communication style: Simple, everyday language.
 ## Frontend Architecture
 The client-side application is built with React 18 and TypeScript, utilizing a modern component-based architecture. The UI framework is based on shadcn/ui components with Radix UI primitives, providing accessible and consistent design patterns. Styling is handled through Tailwind CSS with a custom design system that includes cultural color palettes (terracotta, forest, amber, etc.) to reflect the application's rural heritage theme. The application uses Wouter for client-side routing and TanStack Query for state management and API communication.
 
-## Backend Architecture
-The server is built with Express.js and TypeScript, following a RESTful API design pattern. The application uses a modular approach with separate concerns for routing, authentication, data storage, and external service integrations. The server handles both API endpoints and serves the static frontend assets in production, with Vite providing development server capabilities and hot module replacement.
+## Django Backend Architecture (Current Implementation)
+The application is now built with Django 5.2.5 and Django REST Framework, following Django best practices with modular app structure:
+
+### Django Apps Structure:
+- **Villages App**: Manages tribal villages, VR tours, and AI-generated cultural stories
+- **Marketplace App**: Handles entrepreneurs, products, orders, and Stripe payment integration
+- **Training App**: Ubuntu-based digital skills modules with user progress tracking
+- **Accounts App**: Extended user profiles with Stripe customer integration
+
+### API Endpoints:
+- `/api/villages/` - CRUD operations for tribal villages with filtering and search
+- `/api/entrepreneurs/` - Traditional artisan profiles and management
+- `/api/products/` - Authentic South African products and experiences
+- `/api/orders/` - Payment processing and order management
+- `/api/training-modules/` - Ubuntu digital skills training content
+- `/api/training-progress/` - User learning progress tracking
+- `/api/ai-stories/` - AI-generated cultural narratives
+
+### Database Models:
+- PostgreSQL with Django ORM for data persistence
+- UUID primary keys for all major entities
+- ArrayField for complex data (VR images, tags, specialties)
+- Foreign key relationships with proper constraints
+
+## Original Express.js Architecture (Deprecated)
+The previous server was built with Express.js and TypeScript, following a RESTful API design pattern with Drizzle ORM and TypeScript. This has been fully converted to Django.
 
 ## Authentication System
 Authentication is implemented using Replit's OpenID Connect (OIDC) system with Passport.js strategy. The system includes session management using PostgreSQL-backed session storage with automatic session expiration and secure cookie handling. User data is persisted with profile information including Stripe integration for subscription management.
