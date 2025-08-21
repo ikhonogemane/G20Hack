@@ -23,7 +23,7 @@ export default function Landing() {
             From <span className="text-amber">Roots</span> to <span className="text-coral">Realities</span>
           </h1>
           <p className="text-xl md:text-2xl text-gray-200 mb-8 max-w-3xl mx-auto leading-relaxed">
-            Discover authentic rural communities through immersive virtual experiences while empowering local entrepreneurs with digital skills and global market access
+            Discover authentic South African tribal villages - Zulu, Xhosa, Tswana, Sotho, Ndebele, and Venda communities through immersive virtual experiences while supporting traditional artisans and cultural preservation
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center items-center">
@@ -45,15 +45,15 @@ export default function Landing() {
           <div className="mt-12 flex justify-center space-x-8 text-white text-sm">
             <div className="flex items-center space-x-2">
               <div className="w-2 h-2 bg-amber rounded-full" />
-              <span>50+ Villages</span>
+              <span>6 Tribal Villages</span>
             </div>
             <div className="flex items-center space-x-2">
               <div className="w-2 h-2 bg-coral rounded-full" />
-              <span>500+ Entrepreneurs</span>
+              <span>Traditional Artisans</span>
             </div>
             <div className="flex items-center space-x-2">
               <div className="w-2 h-2 bg-sage rounded-full" />
-              <span>12 Countries</span>
+              <span>South African Heritage</span>
             </div>
           </div>
         </div>
@@ -68,10 +68,10 @@ export default function Landing() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center mb-16">
             <h2 className="font-poppins font-bold text-4xl md:text-5xl text-gray-900 mb-6">
-              Bridging Digital Divides
+              Preserving South African Heritage
             </h2>
             <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-              Our platform connects global travelers with authentic rural experiences while providing communities with the digital tools they need to thrive
+              Our platform connects global visitors with authentic South African tribal cultures while empowering traditional artisans with digital tools and Ubuntu-based business principles
             </p>
           </div>
           
@@ -80,24 +80,24 @@ export default function Landing() {
               <div className="w-16 h-16 bg-gradient-to-br from-forest to-deep-blue rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
                 <Globe className="w-8 h-8 text-white" />
               </div>
-              <h3 className="font-poppins font-semibold text-xl text-gray-900 mb-4">Virtual Tourism</h3>
-              <p className="text-gray-600 leading-relaxed">Experience authentic rural cultures through immersive 360° tours and AI-powered storytelling that brings communities to life</p>
+              <h3 className="font-poppins font-semibold text-xl text-gray-900 mb-4">Tribal Village Tours</h3>
+              <p className="text-gray-600 leading-relaxed">Experience authentic South African tribal cultures through immersive 360° tours of Zulu, Xhosa, Tswana, Sotho, Ndebele, and Venda villages</p>
             </div>
             
             <div className="group text-center p-8 rounded-2xl bg-gradient-to-br from-orange-50 to-red-50 hover:shadow-lg transition-all duration-300">
               <div className="w-16 h-16 bg-gradient-to-br from-terracotta to-coral rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
                 <Users className="w-8 h-8 text-white" />
               </div>
-              <h3 className="font-poppins font-semibold text-xl text-gray-900 mb-4">Global Marketplace</h3>
-              <p className="text-gray-600 leading-relaxed">Connect directly with rural entrepreneurs to purchase authentic crafts, foods, and experiences while supporting their livelihoods</p>
+              <h3 className="font-poppins font-semibold text-xl text-gray-900 mb-4">Traditional Marketplace</h3>
+              <p className="text-gray-600 leading-relaxed">Purchase authentic South African products - Zulu beadwork, Basotho blankets, traditional biltong, rooibos tea, and cultural experiences directly from artisans</p>
             </div>
             
             <div className="group text-center p-8 rounded-2xl bg-gradient-to-br from-green-50 to-emerald-50 hover:shadow-lg transition-all duration-300">
               <div className="w-16 h-16 bg-gradient-to-br from-sage to-green-500 rounded-2xl flex items-center justify-center mx-auto mb-6 group-hover:scale-110 transition-transform">
                 <Star className="w-8 h-8 text-white" />
               </div>
-              <h3 className="font-poppins font-semibold text-xl text-gray-900 mb-4">Digital Upskilling</h3>
-              <p className="text-gray-600 leading-relaxed">Empower rural communities with essential digital literacy, e-commerce skills, and online marketing training</p>
+              <h3 className="font-poppins font-semibold text-xl text-gray-900 mb-4">Ubuntu Digital Training</h3>
+              <p className="text-gray-600 leading-relaxed">Empower South African rural artisans with digital literacy, Ubuntu-based cooperative principles, and cultural heritage preservation training</p>
             </div>
           </div>
         </div>

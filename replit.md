@@ -1,6 +1,15 @@
 # Overview
 
-Roots to Realities is a comprehensive web application that connects global users with rural communities through immersive virtual experiences and e-commerce. The platform enables users to explore authentic rural villages through 360° virtual tours, purchase products from local entrepreneurs, and access digital skills training modules. The application aims to bridge the digital divide by empowering rural communities with technology while providing sustainable economic opportunities through cultural tourism and direct market access.
+Roots to Realities is a comprehensive web application that connects global users with authentic South African tribal villages through immersive virtual experiences and e-commerce. The platform enables users to explore traditional Zulu, Xhosa, Tswana, Sotho, Ndebele, and Venda communities through 360° virtual tours, purchase authentic South African traditional products (beadwork, blankets, biltong, rooibos tea), and access digital skills training modules designed for African rural development. The application aims to preserve and promote South African cultural heritage while empowering rural communities with sustainable economic opportunities through cultural tourism and direct market access.
+
+## Recent Updates (August 2025)
+
+**Major Content Localization to South Africa:**
+- Completely rebuilt village database with 6 authentic South African tribal villages
+- Updated all entrepreneurs to represent traditional South African artisans  
+- Replaced products with authentic South African items (biltong, bobotie experiences, Zulu beadwork, Basotho blankets)
+- Training modules now focus on Ubuntu business principles and South African rural development
+- All content now authentically represents Zulu, Xhosa, Tswana, Sotho, Ndebele, and Venda cultures
 
 # User Preferences
 
